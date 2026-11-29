@@ -1,4 +1,5 @@
 # Builds the static site and publishes it to GitHub Pages on every push to main.
+# GitHub Pages serves the `gh-pages` branch, which this workflow replaces in full on every run.
 # The public URL never changes: https://retajziad.github.io/cultural-portfolio/
 name: Deploy to GitHub Pages
 
@@ -8,16 +9,14 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
   group: pages
   cancel-in-progress: false
 
 jobs:
-  build:
+  deploy:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -34,17 +33,13 @@ jobs:
           test -f dist/404.html
           test "$(find dist -name index.html | wc -l)" -ge 15
           for f in public/docs/*/*.pdf; do cmp "$f" "dist/${f#public/}"; done
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: dist
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
+          touch dist/.nojekyll
+      - name: Publish to the gh-pages branch
+        run: |
+          cd dist
+          git init -q -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Publish ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" gh-pages

@@ -19,7 +19,7 @@ npm run build:preview   # explicit index.html links, for file/preview hosting
 
 **Live site:** https://retajziad.github.io/cultural-portfolio/
 
-The site is published by GitHub Pages from this repository (`retajziad/cultural-portfolio`). The workflow in `.github/workflows/deploy.yml` builds the site and replaces the live version **in place** every time `main` changes, so the URL never changes.
+The site is published by GitHub Pages from this repository (`retajziad/cultural-portfolio`). The workflow in `.github/workflows/deploy.yml` builds the site from `main` and publishes it to the `gh-pages` branch, which GitHub Pages serves. The live version is replaced **in place** every time `main` changes, so the URL never changes. Never edit `gh-pages` by hand.
 
 To publish an update:
 1. Edit the content (`content/…`) or add files (for example, PDFs in `public/docs/<project>/`).

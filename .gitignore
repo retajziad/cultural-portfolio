@@ -3,5 +3,5 @@ dist/
 tests/results.json
 tests/__pycache__/
 # Private working notes (evidence register, change logs, handoff). Kept out of the public repository.
-docs/
+/docs/
 .DS_Store

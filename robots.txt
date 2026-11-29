@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://retajziad.github.io/cultural-portfolio/sitemap.xml

@@ -1,0 +1,90 @@
+{
+ "amad-irth": {
+  "w": 1152,
+  "h": 720
+ },
+ "amad-kinda": {
+  "w": 800,
+  "h": 720
+ },
+ "amad-maras": {
+  "w": 992,
+  "h": 720
+ },
+ "amad-mark": {
+  "w": 1600,
+  "h": 900
+ },
+ "amad-midad": {
+  "w": 992,
+  "h": 774
+ },
+ "amad-silah": {
+  "w": 992,
+  "h": 720
+ },
+ "amad-ura": {
+  "w": 992,
+  "h": 720
+ },
+ "maheer-app": {
+  "w": 1600,
+  "h": 900
+ },
+ "medhal-cups": {
+  "w": 1600,
+  "h": 900
+ },
+ "mishkah-workflow": {
+  "w": 1600,
+  "h": 900
+ },
+ "qans-boq": {
+  "w": 1600,
+  "h": 900
+ },
+ "qans-cover": {
+  "w": 1600,
+  "h": 900
+ },
+ "qans-field": {
+  "w": 976,
+  "h": 576
+ },
+ "qans-memory": {
+  "w": 1600,
+  "h": 900
+ },
+ "qans-prototype": {
+  "w": 1600,
+  "h": 900
+ },
+ "qans-sitemap": {
+  "w": 1600,
+  "h": 900
+ },
+ "thamratna-bardiyah": {
+  "w": 1600,
+  "h": 926
+ },
+ "thamratna-coffee": {
+  "w": 506,
+  "h": 902
+ },
+ "thamratna-cream": {
+  "w": 1100,
+  "h": 965
+ },
+ "thamratna-iced-tea": {
+  "w": 1600,
+  "h": 1276
+ },
+ "thamratna-labneh": {
+  "w": 748,
+  "h": 638
+ },
+ "thamratna-muhalla": {
+  "w": 924,
+  "h": 778
+ }
+}
